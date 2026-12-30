@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://FernandaSalome.github.io/zippio/sitemap.xml
+Sitemap: https://fernandasalome.github.io/zippio/sitemap.xml
